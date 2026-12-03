@@ -229,8 +229,8 @@ const TOOLS = [
     solution:
       "Upload your STARS report and the sections you're planning to take. RegCheck catches everything that would make registration fail, before you try.",
     status: "live",
-    link: "https://usc-bbh.github.io/next-sem-validator/",
-    repos: [{ label: "Repo", url: "https://github.com/usc-bbh/next-sem-validator" }],
+    link: "https://usc-bbh.github.io/regcheck/",
+    repos: [{ label: "Repo", url: "https://github.com/usc-bbh/regcheck" }],
     leads: [P.agastya, P.tanzil],
     contributors: [P.natalie],
     team: TOOL_BUILDERS,
