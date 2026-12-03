@@ -228,8 +228,8 @@ const TOOLS = [
       "You don't find out your schedule is broken until WebReg rejects it mid-registration, whether it's a time conflict, a full section, a missing D-clearance, or a lab you forgot to add. By then your spot is gone.",
     solution:
       "Upload your STARS report and the sections you're planning to take. RegCheck catches everything that would make registration fail, before you try.",
-    status: "in_progress",
-    link: null,
+    status: "live",
+    link: "https://usc-bbh.github.io/next-sem-validator/",
     repos: [{ label: "Repo", url: "https://github.com/usc-bbh/next-sem-validator" }],
     leads: [P.agastya, P.tanzil],
     contributors: [P.natalie],
